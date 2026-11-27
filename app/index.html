@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara in Numbers — Indonesia's statistics, explored</title>
+<meta name="description" content="Indonesia's real statistics, explored as answers to questions: people, money, work and daily life, 2015–2025, with sources for every figure.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">◈</span> Nusantara <span class="brand-light">in Numbers</span></a>
+    <nav class="main-nav" aria-label="Sections">
+      <a class="nav-link" href="#/">Home</a>
+      <a class="nav-link" href="#/people">People</a>
+      <a class="nav-link" href="#/money">Money</a>
+      <a class="nav-link" href="#/work">Work</a>
+      <a class="nav-link" href="#/daily">Daily life</a>
+      <a class="nav-link" href="#/provinces">Provinces</a>
+      <a class="nav-link" href="#/sources">Sources</a>
+    </nav>
+  </div>
+  <div class="year-bar">
+    <button id="year-minus" class="year-step" aria-label="Previous year">−</button>
+    <label for="year-slider">Year <strong id="year-readout">2025</strong></label>
+    <input id="year-slider" type="range" min="2015" max="2025" step="1" value="2025" aria-label="Choose a year from 2015 to 2025">
+    <button id="year-plus" class="year-step" aria-label="Next year">+</button>
+    <span class="year-hint">Slide to move every number on this site through time.</span>
+  </div>
+</header>
+<main id="app" class="page"></main>
+<footer class="site-footer">
+  <p><strong>Nusantara in Numbers</strong> — Indonesia's statistics, explored as answers to questions. Every figure carries its source and year; see <a href="#/sources">Sources</a>.</p>
+  <p>Figures: BPS-Statistics Indonesia, United Nations World Population Prospects 2024, Pertamina, PLN and the National Food Agency. This is an original site built for the make.fun "best national statistics site" bounty. It runs entirely from its own files.</p>
+</footer>
+</body>
+</html>
